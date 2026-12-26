@@ -1,0 +1,10 @@
+Test,Beklenen,Sonuc,Durum,Ayrinti
+Normal çalışma değerleri,NORMAL,NORMAL,GEÇTİ,"hata=0.008721, eşik=0.102804"
+Aşırı sıcaklık,ANOMALİ,ANOMALİ,GEÇTİ,"hata=3.507148, eşik=0.102804"
+Yüksek titreşim,ANOMALİ,ANOMALİ,GEÇTİ,"hata=7.818932, eşik=0.102804"
+Negatif motor devri,HATA,HATA,GEÇTİ,Motor_RPM=-500 fiziksel sınırların dışında (0 ile 10000 arası olmalı).
+Eksik sensör bilgisi,HATA,HATA,GEÇTİ,Eksik sensör bilgisi: Pressure
+Sayısal alana metin,HATA,HATA,GEÇTİ,"Temperature sayısal olmalıdır, gelen değer: 'çok sıcak'"
+Tüm sensörler sıfır,HATA,HATA,GEÇTİ,Tüm sensörler sıfır: makine kapalı veya sensör/bağlantı arızası olabilir.
+Makine 1 (arşiv A),NORMAL,NORMAL,GEÇTİ,"hata=0.008721, eşik=0.102804"
+Makine 2 (arşiv B),NORMAL,NORMAL,GEÇTİ,"hata=0.008721, eşik=0.102804"

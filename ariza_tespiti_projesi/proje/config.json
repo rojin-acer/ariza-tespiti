@@ -1,0 +1,15 @@
+{
+  "best_model": "Model C (Huber)",
+  "threshold": 0.10280368477106094,
+  "threshold_percentile": 95,
+  "error_metric": "mean_squared_error",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "huber_delta": 1.0
+}

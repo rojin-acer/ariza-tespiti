@@ -1,0 +1,6 @@
+Fault_Type,Model A (MSE),Model B (MAE),Model C (Huber)
+Asiri_Isinma,1.0,1.0,1.0
+Basinc_Arizasi,0.37142857142857144,0.45714285714285713,0.4
+Mekanik_Titresim,1.0,1.0,1.0
+Motor_Zorlanmasi,1.0,1.0,1.0
+Normal,0.02666666666666667,0.02666666666666667,0.02666666666666667
