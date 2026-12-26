@@ -21,5 +21,5 @@ Kodlar, veri üretimi ve rapor metni yapay zekâ (Claude) ile üretilmiş ve yap
 - Model ayrı bir süreçte yeniden yüklendi; 450 test kaydında tahminler eşleşti (en büyük hata farkı ~5e-7).
 
 ## Benim yaptığım düzenlemeler
-> Bu bölümü kendin doldur: kodu kendi bilgisayarında çalıştırınca neyi değiştirdiğini, hangi hatayı
-> aldığını ve nasıl çözdüğünü yaz.
+> ilk başta grafikleri geminede yaptırdım daha sonrasında cloud üzerinden yaptırdım farklı sonuçlar verdi onları düzelttim daha sonrasında küçük matematiksel farklılıklar vardı onları düzenledim
+> 
